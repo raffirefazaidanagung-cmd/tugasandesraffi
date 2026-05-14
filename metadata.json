@@ -1,0 +1,6 @@
+{
+  "name": "SiFinance",
+  "description": "Platform manajemen keuangan terintegrasi untuk UMKM, membantu mengelola kasir, inventori, karyawan, dan laporan keuangan dengan bantuan AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Financial Management", "POS System", "Inventory Tracking", "AI Business Assistant"]
+}
